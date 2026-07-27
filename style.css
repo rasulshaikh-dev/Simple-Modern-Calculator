@@ -1,0 +1,124 @@
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/*  Body */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#141e30,#243b55);
+    min-height:100vh;
+}
+
+/* Calculator */
+
+.calculator{
+    width:100%;
+    max-width:380px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 30px rgba(0,0,0,0.35);
+}
+
+/* Heading */
+
+.title{
+    color:#fff;
+    text-align:center;
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    color:#dcdcdc;
+    text-align:center;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* Display */
+
+.display{
+    height:70px;
+    font-size:28px;
+    text-align:right;
+    margin-bottom:20px;
+    border:none;
+    border-radius:12px;
+    background:#f5f5f5;
+    padding-right:15px;
+    font-weight:600;
+}
+
+/* Buttons Grid */
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+/*Buttons */
+
+.buttons .btn{
+    height:65px;
+    font-size:22px;
+    border-radius:12px;
+    transition:.3s;
+    font-weight:600;
+}
+
+/*Hover Effect */
+
+.buttons .btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+/* Active Effect */
+
+.buttons .btn:active{
+    transform:scale(.96);
+}
+
+/* Operator */
+
+.operator{
+    color:#fff;
+}
+
+/* Equal Button */
+
+.equal{
+    font-size:24px;
+}
+
+/* Responsive */
+
+@media(max-width:576px){
+
+    .calculator{
+        max-width:340px;
+        padding:20px;
+    }
+
+    .display{
+        height:65px;
+        font-size:24px;
+    }
+
+    .buttons .btn{
+        height:60px;
+        font-size:20px;
+    }
+
+}
